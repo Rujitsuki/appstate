@@ -1,1 +1,8 @@
-{ "schema": 1, "maintenance": null }
+{
+  "schema": 1,
+  "maintenance": {
+    "code": "host",
+    "start": "2026-11-29T09:57:03Z",
+    "end": "2026-11-29T10:42:03Z"
+  }
+}
